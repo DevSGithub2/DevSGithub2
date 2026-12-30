@@ -73,13 +73,18 @@ Full-stack monthly shift scheduler built in Next.js, TypeScript and Supabase for
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/> <img src="https://img.shields.io/badge/Groq-334155?style=flat-square"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"/> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
 
 ### [CS2Biodata](https://github.com/DevSGithub2/CS2Biodata) - CS2 Player Stats Platform
-Next.js and TypeScript dashboard that shows any Counter-Strike 2 player's match history, FACEIT stats, ranks and inventory from a single search.
+**Live site: [cs2biotdata.me](https://www.cs2biotdata.me)**
 
-- Node.js REST APIs that merge data from two sources (Steam and FACEIT) for the React frontend
-- Steam OpenID login via Better Auth, with user and match data stored in MongoDB Atlas
-- Responsive Tailwind CSS interface for mobile, tablet and desktop
+A free Counter-Strike 2 player lookup. Paste a SteamID64, vanity name or Steam profile link and see the player's Steam profile, ban status, Premier rating, FACEIT stats, inventory and friends on one page.
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+- Next.js 16 (App Router) and TypeScript dashboard; any SteamID64, vanity name or profile URL is resolved on the server
+- Node.js REST APIs that merge Steam, FACEIT Data API v4 and Valve's Game Coordinator, with Premier rating read by a background Steam bot running as a Heroku worker
+- VAC and game-ban checks for the player and their friends, inventory with rarity filters and Steam Market price estimates, and side-by-side player comparison with shareable links
+- Steam OpenID sign-in, with user and match data stored in MongoDB Atlas
+- API keys stay server-side; results cached in MongoDB for 5 minutes, per-IP rate limits, Zod input validation, Vitest unit tests and Sentry monitoring
+- Responsive Tailwind CSS interface tested at 360, 768 and 1280 px, with keyboard focus styles and an accessible modal
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/> <img src="https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white"/>
 
 ### [Convertza](https://convertza.tech) - Private File Conversion Toolkit
 Privacy-first toolkit of 30+ PDF, image, video, audio and text tools that run in the browser with WebAssembly, so files never leave the device. [Source](https://github.com/DevSGithub2/Convertza)
