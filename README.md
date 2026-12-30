@@ -98,9 +98,8 @@ Privacy-first toolkit of 30+ PDF, image, video, audio and text tools that run in
 
 | Project | Description |
 | :--- | :--- |
-| [DevPulse.AI](https://github.com/DevSGithub2/devpulse-ai) | AI-driven code vulnerability scanner, explanation engine and optimization assistant (Next.js, TypeScript, Clerk, AI APIs) |
-| [PrepMind AI](https://github.com/DevSGithub2/Prepmind-Interview-AI) | Automated technical assessment platform for role-specific interview environments (Node.js, JavaScript, Tailwind CSS) |
-| [Binance Signal Bot](https://github.com/DevSGithub2/eth-signal-bot) | Real-time candlestick analysis with automated trading signal notifications (Python, APIs, automation) |
+| [CS2Biodata](https://github.com/DevSGithub2/CS2Biodata) | Free Counter-Strike 2 player lookup that merges Steam, FACEIT and Premier rating data (Next.js, TypeScript, Node.js, MongoDB) |
+| [Smart Roster](https://github.com/DevSGithub2/smart-roster) | Monthly shift scheduler with a rule-based engine and AI conflict explanations (Next.js, TypeScript, Supabase, Groq) |
 
 ---
 
