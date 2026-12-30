@@ -118,5 +118,6 @@ Privacy-first toolkit of 30+ PDF, image, video, audio and text tools that run in
 Open to internships and full-time roles.
 
 - Email: [devsagar746@gmail.com](mailto:devsagar746@gmail.com)
+- University email: [22bcs50145@cuchd.in](mailto:22bcs50145@cuchd.in)
 - LinkedIn: [dev-sagar-3913871a1](https://www.linkedin.com/in/dev-sagar-3913871a1/)
 - Location: Mumbai, India
