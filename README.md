@@ -1,144 +1,117 @@
-<div align="center">
+<h1 align="center">Dev Sagar</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:0A66C2&height=200&section=header&text=Dev%20Sagar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Engineer%20%E2%80%A2%20AI%20Tooling%20Builder&descAlignY=55&descSize=18" width="100%"/>
+<p align="center">
+  <b>Full-Stack Developer &nbsp;|&nbsp; MERN Stack &nbsp;|&nbsp; AI-Assisted Development</b><br/>
+  B.Tech CSE (2026), Chandigarh University &nbsp;·&nbsp; Mumbai, India
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/dev-sagar-3913871a1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:devsagar746@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/DevSGithub2"><img src="https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
 
-<a href="https://www.linkedin.com/in/dev-sagar-3913871a1/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:devsagar887@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/DevSGithub2">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=DevSGithub2&style=for-the-badge&color=10B981" alt="Profile Views"/>
+---
 
-</div>
+## About
 
-<br/>
+Full-stack developer focused on building production-style web applications with the **MERN stack** (MongoDB, Express.js, React, Node.js), plus Next.js and TypeScript. I ship working products with REST APIs, authentication, LLM integration and automated testing, and I use agentic AI tools such as **Claude Code** and **OpenAI Codex** to write, debug and iterate faster.
 
-## 🚀 About Me
+- Building full-stack web apps and AI-integrated developer tooling
+- Focused on Next.js, TypeScript, Node.js, Python backend services and AI APIs
+- Exploring distributed systems, real-time data streaming and autonomous agents
+- Currently deepening my knowledge of LLM tooling and agentic workflows
+- Ask me about Next.js, React, Node.js, Python and API architecture
 
-<div align="center">
+---
 
-```yaml
-🔭 Building full-stack web apps and AI-integrated developer tooling
-⚡ Focused on Next.js, TypeScript, Python backend services, and AI APIs
-🛠️ Exploring distributed systems, real-time data streaming, and autonomous agents
-🌱 Currently deepening my knowledge of LLM tooling and agentic workflows
-💬 Ask me about Next.js, React, Node.js, Python, and API architecture
-📫 Reach me at devsagar887@gmail.com
-```
+## Core Stack
 
-</div>
+<p>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Express.js-334155?style=flat-square&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+</p>
 
-<br/>
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | JavaScript (ES6+), TypeScript, Python, Java, SQL, HTML5, CSS3 |
+| **Frontend** | React.js, Next.js, Tailwind CSS, shadcn/ui, Responsive Design, WebAssembly, Technical SEO |
+| **Backend** | Node.js, Express.js, REST APIs, Flask, Authentication (OAuth, Clerk, Better Auth), Zod |
+| **Databases** | MongoDB, PostgreSQL (Supabase), Redis |
+| **Testing and DevOps** | Vitest, Playwright, Postman, Git, GitHub, Vercel, Heroku, Render |
+| **Tools** | VS Code, GitHub Copilot |
 
-## 🛠️ Tech Stack & Tooling
+---
 
-<div align="center">
+## AI-Assisted Development
 
-**Languages**
+I treat AI as an engineering accelerator, not a substitute for understanding the code. My workflow:
 
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+| Capability | Tools and practices |
+| :--- | :--- |
+| **Agentic coding** | Claude Code, OpenAI Codex for scaffolding, refactoring and debugging |
+| **LLM integration** | Groq APIs in shipped products (conflict explanations in Smart Roster, text tools in Convertza) |
+| **Tooling and protocols** | MCP (Model Context Protocol), prompt engineering |
+| **Quality control** | Unit tests (Vitest), end-to-end tests (Playwright) and Zod input validation around AI-assisted code |
 
-<br/><br/>
+---
 
-**Frameworks & Libraries**
+## Featured Projects
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=111827"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+### [Smart Roster](https://github.com/DevSGithub2/smart-roster) - Roster Management System
+Full-stack monthly shift scheduler built in Next.js, TypeScript and Supabase for Datastraw's internship assessment, planning shifts for 32 staff across 20 brands.
 
-<br/><br/>
+- Rule-based scheduling engine that generates a month's roster in about 20 ms and flags 9 conflict types
+- 5 roster views (company, pod, brand, process, employee) with daily coverage checks and CSV export
+- Groq AI assistant that explains each conflict and suggests a fix, with caching and rate limits
+- 235 Vitest unit tests and 42 Playwright end-to-end tests; all server inputs validated with Zod
 
-**Tools & Platforms**
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/> <img src="https://img.shields.io/badge/Groq-334155?style=flat-square"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"/> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+### [CS2Biodata](https://github.com/DevSGithub2/CS2Biodata) - CS2 Player Stats Platform
+Next.js and TypeScript dashboard that shows any Counter-Strike 2 player's match history, FACEIT stats, ranks and inventory from a single search.
 
-</div>
+- Node.js REST APIs that merge data from two sources (Steam and FACEIT) for the React frontend
+- Steam OpenID login via Better Auth, with user and match data stored in MongoDB Atlas
+- Responsive Tailwind CSS interface for mobile, tablet and desktop
 
-<br/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
 
-## 📌 Featured Projects
+### [Convertza](https://convertza.tech) - Private File Conversion Toolkit
+Privacy-first toolkit of 30+ PDF, image, video, audio and text tools that run in the browser with WebAssembly, so files never leave the device. [Source](https://github.com/DevSGithub2/Convertza)
 
-<div align="center">
+- Merge, split, compress and convert workflows for 5 file types using HTML5 Canvas and the Web Audio API
+- Tesseract.js OCR and 3 AI text tools (summarizer, paraphraser, grammar checker) via the Groq API
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🛡️ DevPulse.AI</h3>
-      <p>AI-driven code vulnerability scanner, explanation engine, and optimization assistant.</p>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white"/>
-      <img src="https://img.shields.io/badge/AI%20APIs-10B981?style=flat-square"/>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🧠 PrepMind AI</h3>
-      <p>Automated technical assessment platform for role-specific interview environments.</p>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827"/>
-      <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-    </td>
-    <td width="33%" valign="top">
-      <h3>📈 Binance Signal Bot</h3>
-      <p>Real-time candlestick analysis with automated trading signal notifications.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/APIs-0A66C2?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Automation-D14836?style=flat-square"/>
-    </td>
-  </tr>
-</table>
+---
 
-</div>
+## Other Projects
 
-<br/>
+| Project | Description |
+| :--- | :--- |
+| [DevPulse.AI](https://github.com/DevSGithub2/devpulse-ai) | AI-driven code vulnerability scanner, explanation engine and optimization assistant (Next.js, TypeScript, Clerk, AI APIs) |
+| [PrepMind AI](https://github.com/DevSGithub2/Prepmind-Interview-AI) | Automated technical assessment platform for role-specific interview environments (Node.js, JavaScript, Tailwind CSS) |
+| [Binance Signal Bot](https://github.com/DevSGithub2/eth-signal-bot) | Real-time candlestick analysis with automated trading signal notifications (Python, APIs, automation) |
 
-## 📊 GitHub Analytics
+---
 
-<div align="center">
+## GitHub Activity
 
-<img src="https://github-readme-stats-fast.vercel.app/api?username=DevSGithub2&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="48%"/>
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=DevSGithub2&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%"/>
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=DevSGithub2&show_icons=true&theme=transparent&hide_border=true&title_color=0A66C2&icon_color=0A66C2&text_color=8b949e&count_private=true" alt="GitHub Stats" width="48%"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=DevSGithub2&layout=compact&theme=transparent&hide_border=true&title_color=0A66C2&text_color=8b949e" alt="Top Languages" width="48%"/>
+</p>
 
-<br/>
+---
 
-<img src="https://streak-stats.demolab.com/?user=DevSGithub2&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="97%"/>
+## Contact
 
-<br/>
+Open to internships and full-time roles.
 
-<img src="https://github-profile-trophy.vercel.app/?username=DevSGithub2&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies" width="97%"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### 📫 Let's Connect
-
-<a href="https://www.linkedin.com/in/dev-sagar-3913871a1/">
-  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:devsagar887@gmail.com">
-  <img src="https://img.shields.io/badge/Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:10B981&height=100&section=footer" width="100%"/>
-
-<sub>Designed with ❤️ by Dev Sagar</sub>
-
-</div>
+- Email: [devsagar746@gmail.com](mailto:devsagar746@gmail.com)
+- LinkedIn: [dev-sagar-3913871a1](https://www.linkedin.com/in/dev-sagar-3913871a1/)
+- Location: Mumbai, India
